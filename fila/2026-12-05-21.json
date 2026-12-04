@@ -1,8 +1,16 @@
 {
  "id": "2026-12-05-21",
- "peca": "d01-post3-numeros",
+ "peca": "d02-post1-prontos",
  "aprovado": true,
- "legenda": "Qual desses números você não conhecia?\n\nA Bíblia católica tem 73 livros porque inclui sete livros a mais no Antigo Testamento. Em algumas edições católicas, os salmos 119 e 117 aparecem como 118 e 116.\n\n#biblia #curiosidadesbiblicas #estudobiblico #fe",
- "tipo": "simples",
- "imagem": "https://raw.githubusercontent.com/canalbobproctor2025-hub/traco-de-fe-posts/main/media/2026-12-05-21/1.jpg"
+ "legenda": "Deus chamou cada uma delas mesmo assim.\n\nQual dessas respostas parece com a sua? Salve para o dia em que você duvidar.\n\n#biblia #estudobiblico #chamado #fe",
+ "tipo": "carrossel",
+ "imagens": [
+  "https://raw.githubusercontent.com/canalbobproctor2025-hub/traco-de-fe-posts/main/media/d02-post1-prontos/1.jpg",
+  "https://raw.githubusercontent.com/canalbobproctor2025-hub/traco-de-fe-posts/main/media/d02-post1-prontos/2.jpg",
+  "https://raw.githubusercontent.com/canalbobproctor2025-hub/traco-de-fe-posts/main/media/d02-post1-prontos/3.jpg",
+  "https://raw.githubusercontent.com/canalbobproctor2025-hub/traco-de-fe-posts/main/media/d02-post1-prontos/4.jpg",
+  "https://raw.githubusercontent.com/canalbobproctor2025-hub/traco-de-fe-posts/main/media/d02-post1-prontos/5.jpg",
+  "https://raw.githubusercontent.com/canalbobproctor2025-hub/traco-de-fe-posts/main/media/d02-post1-prontos/6.jpg",
+  "https://raw.githubusercontent.com/canalbobproctor2025-hub/traco-de-fe-posts/main/media/d02-post1-prontos/7.jpg"
+ ]
 }

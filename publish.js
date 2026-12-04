@@ -1,7 +1,7 @@
 // Publica no Instagram o item da fila do horário atual (ou o id informado).
 // Uso:
-//   node publish.js                 -> publica o post do horário atual (8h, 12h, 15h, 18h ou 21h de Brasília)
-//   node publish.js 2026-12-05-08   -> publica esse id
+//   node publish.js                 -> publica o post do horário atual (7h, 12h, 17h, 19h ou 21h de Brasília)
+//   node publish.js 2026-12-05-07   -> publica esse id
 //   node publish.js <id> --teste    -> cria os contêineres na Meta e valida, SEM publicar
 // O token não fica no código: o proxy do ambiente o injeta nas chamadas a graph.facebook.com.
 const { execFileSync } = require('child_process');
@@ -9,7 +9,7 @@ const fs = require('fs');
 
 const IG = '17841462095639455';
 const API = 'https://graph.facebook.com/v21.0';
-const HORARIOS = [8, 12, 15, 18, 21];
+const HORARIOS = [7, 12, 17, 19, 21];
 
 function api(method, path, params = {}) {
   const args = ['-s', '-X', method, `${API}/${path}`];
@@ -79,7 +79,7 @@ function criarConteiner(item) {
 (function main() {
   const teste = process.argv.includes('--teste');
   const id = process.argv.slice(2).find((a) => !a.startsWith('--')) || slotAtual();
-  if (!id) return console.log('Fora de um horário de publicação (8h, 12h, 15h, 18h, 21h). Nada a fazer.');
+  if (!id) return console.log('Fora de um horário de publicação (7h, 12h, 17h, 19h, 21h). Nada a fazer.');
   const arq = `fila/${id}.json`;
   if (!fs.existsSync(arq)) return console.log(`FILA VAZIA: não há post para ${id}. Gere um novo lote.`);
   const item = JSON.parse(fs.readFileSync(arq, 'utf8'));
